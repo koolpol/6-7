@@ -3,105 +3,115 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Level Up Life: Hack Your Brain, Not Grades</title>
-
-<!-- Google Fonts -->
+<title>Cheating Exposed - Gen Alpha Edition</title>
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-
 <style>
+  /* Basic Reset & Fonts */
   * {margin:0; padding:0; box-sizing:border-box;}
-  html, body {height:100%; font-family: 'Roboto', sans-serif; overflow-x:hidden;}
-  body {background:#0d0d0d; color:#f0f0f0; scroll-behavior:smooth;}
-  h1,h2,h3 {font-family:'Orbitron', sans-serif;}
-  section {height:100vh; display:flex; justify-content:center; align-items:center; text-align:center; padding:2rem; scroll-snap-align:start;}
-  .slide {width:90%; max-width:900px;}
-  .highlight {color:#ff3c78;}
-  html {scroll-snap-type: y mandatory;}
-  .fade-in {opacity:0; transform:translateY(50px); transition: all 1s ease-out;}
-  .fade-in.visible {opacity:1; transform:translateY(0);}
-  .btn {padding:0.8rem 1.5rem; border:2px solid #ff3c78; color:#ff3c78; border-radius:5px; margin-top:2rem; cursor:pointer; font-weight:bold; transition:0.3s;}
-  .btn:hover {background:#ff3c78; color:#0d0d0d;}
+  body {
+    font-family: 'Roboto', sans-serif;
+    color:#fff;
+    background:#0d0d0d;
+    overflow-x:hidden;
+  }
+  a {color:#fff; text-decoration:none;}
+  h1,h2,h3 {font-family:'Orbitron', sans-serif; font-weight:700;}
+  
+  /* Container */
+  .section {
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:50px 20px;
+    text-align:center;
+    scroll-snap-align:start;
+  }
+  
+  /* Hero */
+  #hero {background: linear-gradient(135deg, #1f1f1f, #111);}
+  #hero h1 {font-size:3rem; margin-bottom:20px; color:#ff00ff;}
+  #hero p {font-size:1.5rem; max-width:800px; line-height:1.5; color:#ff77ff;}
+  
+  /* Sections */
+  .info {background:#111; transition:all 0.5s ease;}
+  .info h2 {font-size:2.5rem; margin-bottom:20px; color:#00ffff;}
+  .info p {font-size:1.2rem; max-width:700px; line-height:1.6; margin-bottom:15px; color:#ccc;}
+  .quote {font-style:italic; color:#ff77ff; margin:10px 0; border-left:4px solid #ff77ff; padding-left:10px;}
+  .stat {font-weight:bold; color:#00ff77; margin:10px 0;}
+  
+  /* Scroll Snap */
+  html {scroll-behavior:smooth; scroll-snap-type:y mandatory;}
+  
+  /* Footer */
+  footer {height:80px; display:flex; align-items:center; justify-content:center; background:#111; color:#fff;}
+  
+  /* Animations */
+  .fade-in {opacity:0; transform:translateY(30px); transition:opacity 1s ease-out, transform 1s ease-out;}
+  .fade-in.show {opacity:1; transform:translateY(0);}
 </style>
 </head>
 <body>
 
-<!-- Background Phonk Audio -->
-<audio autoplay loop id="bg-music">
+<!-- Phonk Music -->
+<audio id="phonk" autoplay loop>
   <source src="phonk-phonk-music-340264.mp3" type="audio/mpeg">
 </audio>
 
-<!-- Sections -->
-<section style="background:#0d0d0d;">
-  <div class="slide fade-in">
-    <h1>Yo Alpha, listen up 👀</h1>
-    <h2 class="highlight">Cheating? Nah, that’s weak.</h2>
-    <p>You’re not here to flex on grades, you’re here to flex on life. Let’s get that XP right.</p>
-  </div>
+<!-- Hero Section -->
+<section id="hero" class="section">
+  <h1>Cheating Ain't a Flex</h1>
+  <p>Yo, listen. Cheating is everywhere, but your future self will see through it. Let’s break down why messing with your grades today might haunt your career tomorrow.</p>
 </section>
 
-<section style="background:#111;">
-  <div class="slide fade-in">
-    <h2>Brain over shortcuts 🧠⚡</h2>
-    <p>Research says cheating is everywhere… but here’s the plot twist: <span class="highlight">real winners don’t take the easy way.</span></p>
-    <p>High motivation + skill upgrade = natural cheatcode. You feel me?</p>
-  </div>
+<!-- Section 1: Reality Check -->
+<section class="section info fade-in">
+  <h2>Cheating is Global, Not Just Your School</h2>
+  <p>Research shows cheating is not just a “kid thing.” The U.S. study found that <span class="quote">“cheating among college and high school students… is widespread and growing”</span>, while the Malaysian study confirms it includes <span class="quote">“all types of cheating such as plagiarism [and] unauthorized help”</span> (Mohamed Saat et al., 2012).</p>
+  <p class="stat">Fact: Academic dishonesty is real, worldwide, and growing.</p>
 </section>
 
-<section style="background:#0d0d0d;">
-  <div class="slide fade-in">
-    <h2>Flex smarter, not harder 💎</h2>
-    <p>Pressure? Deadlines? We all got ‘em. But stacking your skills > stacking plagiarism.</p>
-    <p>Every skill you learn = XP you keep forever. Cheat = temporary buff. Real Alpha = permanent gain.</p>
-  </div>
+<!-- Section 2: Peer Pressure & Tech -->
+<section class="section info fade-in">
+  <h2>Why Students Cheat</h2>
+  <p>Peers and pressure got your back? Maybe not. Students admitted <span class="quote">“it's almost kind of acceptable”</span>, and that <span class="quote">“if cheating is going to get you the grade, then that’s the way to do it”</span>. Tech makes it easier too: <span class="quote">“I can go home, cut and paste… there is so much on the Internet now, that it’s easy.”</span></p>
+  <p class="stat">Moral: Social circles + tech = temptation on steroids.</p>
 </section>
 
-<section style="background:#111;">
-  <div class="slide fade-in">
-    <h2>Squad vibes = upgrade</h2>
-    <p>Hang with people who level up, not cheat. Social learning = real-world hack. You’re basically absorbing XP just by being around them.</p>
-  </div>
+<!-- Section 3: Consequences -->
+<section class="section info fade-in">
+  <h2>Short-term Wins, Long-term Losses</h2>
+  <p>Cheating now feels fine, but research warns: students who cheat may <span class="quote">“engage in dishonest behaviour in the workplace in future”</span> (Mohamed Saat et al., 2012). Even teachers who don’t enforce rules only fuel the fire.</p>
+  <p class="stat">Mean score on academic dishonesty (Malaysian students) = 2.75 (neutral, still high risk).</p>
 </section>
 
-<section style="background:#0d0d0d;">
-  <div class="slide fade-in">
-    <h2 class="highlight">Internet is a tool, not a crutch 🔧</h2>
-    <p>Yeah, info is everywhere. But the alpha move? Using it to learn, not copy.</p>
-    <p>Turn resources into skill points. That’s how you max stats IRL.</p>
-  </div>
+<!-- Section 4: Stay Woke -->
+<section class="section info fade-in">
+  <h2>Keep it 100</h2>
+  <p>Universities stress that integrity matters. Honour codes, understanding regulations, and learning ethics help you dodge the trap. As one student said: <span class="quote">“You have to change what people think. You have to make people not want to cheat.”</span></p>
+  <p class="stat">High achievers (GPA 3.5-4.0) cheat less — ethics pays off.</p>
 </section>
 
-<section style="background:#111;">
-  <div class="slide fade-in">
-    <h2>Level up mindset = OP</h2>
-    <p>"Students who cheat may fall into a loop of bad habits." – research says</p>
-    <p>You’re not here to be basic. You’re here to dominate the map. Every honest move = XP, respect, and true skill.</p>
-  </div>
-</section>
-
-<section style="background:#0d0d0d;">
-  <div class="slide fade-in">
-    <h2 class="highlight">TL;DR for the real ones</h2>
-    <p>Cheating = weak buff. Learning = permanent power-up. Stack XP, unlock levels, become legend.</p>
-    <button class="btn" onclick="document.getElementById('bg-music').muted = !document.getElementById('bg-music').muted;">Toggle Phonk Vibe 🔊</button>
-  </div>
-</section>
+<!-- Footer -->
+<footer>
+  <p>Academic Dishonesty Research | Stay Woke, Keep it 100</p>
+</footer>
 
 <script>
-  // Scroll animations
+  // Scroll animation for sections
   const faders = document.querySelectorAll('.fade-in');
-  const appearOptions = {threshold:0.3, rootMargin:"0px 0px -50px 0px"};
+  const appearOptions = {threshold: 0.3, rootMargin: "0px 0px -50px 0px"};
   const appearOnScroll = new IntersectionObserver(function(entries, observer){
-    entries.forEach(entry=>{
-      if(!entry.isIntersecting) return;
-      entry.target.classList.add('visible');
-      observer.unobserve(entry.target);
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('show');
+        observer.unobserve(entry.target);
+      }
     });
   }, appearOptions);
-  faders.forEach(fader=>appearOnScroll.observe(fader));
 
-  // Autoplay fix for some browsers
-  window.addEventListener('click', ()=>document.getElementById('bg-music').play());
+  faders.forEach(fader => {appearOnScroll.observe(fader);});
 </script>
-
 </body>
 </html>
