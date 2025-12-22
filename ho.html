@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Level Up or Lie?</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #020617;
+  color: white;
+  overflow-x: hidden;
+}
+
+.snap {
+  scroll-snap-type: y mandatory;
+  height: 100vh;
+  overflow-y: scroll;
+}
+
+.slide {
+  scroll-snap-align: start;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px;
+}
+
+.card {
+  max-width: 900px;
+}
+
+h1 {
+  font-size: 4rem;
+  color: #38bdf8;
+  text-shadow: 0 0 25px rgba(56,189,248,0.8);
+}
+
+h2 {
+  font-size: 2.8rem;
+  color: #f472b6;
+}
+
+p {
+  font-size: 1.4rem;
+  line-height: 1.7;
+}
+
+.hard {
+  color: #f87171;
+  font-weight: bold;
+  font-size: 1.6rem;
+}
+
+.green {
+  color: #4ade80;
+}
+
+.small {
+  opacity: 0.7;
+  font-size: 1.1rem;
+}
+
+/* AUDIO OVERLAY */
+#audioOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(2,6,23,0.95);
+  z-index: 999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+#audioOverlay button {
+  padding: 20px 40px;
+  font-size: 1.3rem;
+  border-radius: 40px;
+  border: none;
+  cursor: pointer;
+  background: #38bdf8;
+  color: black;
+}
+
+#audioOverlay p {
+  margin-top: 20px;
+  opacity: 0.8;
+}
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND MUSIC (PHONK, INSTRUMENTAL) -->
+<audio id="bgm" loop muted>
+  <!-- Replace this file with ANY SCHOOL-SAFE PHONK INSTRUMENTAL -->
+  <source src="phonk.mp3" type="audio/mpeg">
+</audio>
+
+<!-- TAP TO START AUDIO -->
+<div id="audioOverlay">
+  <button onclick="startAudio()">▶ TAP TO START</button>
+  <p>Background music on · instrumental phonk</p>
+</div>
+
+<div class="snap">
+
+<!-- SLIDE 1 -->
+<section class="slide">
+  <div class="card">
+    <h1>EVERYONE CHEATS.</h1>
+    <p class="small">(That’s what students say.)</p>
+    <p>
+      Research found cheating is common, growing,
+      and treated like part of school life.
+    </p>
+  </div>
+</section>
+
+<!-- SLIDE 2 -->
+<section class="slide">
+  <div class="card">
+    <h2>HERE’S THE PROBLEM</h2>
+    <p>
+      When something feels normal,
+      people stop questioning it.
+    </p>
+    <p class="hard">
+      Normal doesn’t mean harmless.
+    </p>
+  </div>
+</section>
+
+<!-- SLIDE 3 -->
+<section class="slide">
+  <div class="card">
+    <h2>STUDENTS ADMITTED THIS</h2>
+    <p>The first time cheating feels wrong.</p>
+    <p>The second time feels easier.</p>
+    <p class="hard">Then the guilt disappears.</p>
+  </div>
+</section>
+
+<!-- SLIDE 4 -->
+<section class="slide">
+  <div class="card">
+    <h2>WHY IT HAPPENS</h2>
+    <p>Pressure to succeed is heavy.</p>
+    <p>Grades feel like survival.</p>
+    <p class="hard">
+      When winning matters more than learning,
+      integrity gets traded.
+    </p>
+  </div>
+</section>
+
+<!-- SLIDE 5 -->
+<section class="slide">
+  <div class="card">
+    <h2>PEER EFFECT</h2>
+    <p>“Everyone else is doing it.”</p>
+    <p class="hard">
+      Silence becomes approval.
+    </p>
+  </div>
+</section>
+
+<!-- SLIDE 6 -->
+<section class="slide">
+  <div class="card">
+    <h2>TECH MADE IT EASY</h2>
+    <p>Copy. Paste. Submit.</p>
+    <p class="hard">
+      Easy doesn’t mean free.
+    </p>
+  </div>
+</section>
+
+<!-- SLIDE 7 -->
+<section class="slide">
+  <div class="card">
+    <h2>BLAME MODE</h2>
+    <p>Teachers. Rules. System.</p>
+    <p class="hard">
+      Blame doesn’t cancel consequences.
+    </p>
+  </div>
+</section>
+
+<!-- SLIDE 8 -->
+<section class="slide">
+  <div class="card">
+    <h2>LONG GAME</h2>
+    <p>
+      Research links school cheating
+      to dishonesty later in life.
+    </p>
+    <p class="hard">
+      Habits don’t reset.
+    </p>
+  </div>
+</section>
+
+<!-- SLIDE 9 -->
+<section class="slide">
+  <div class="card">
+    <h2>THIS IS TRAINING</h2>
+    <p class="hard">
+      Every shortcut teaches dependency.
+    </p>
+  </div>
+</section>
+
+<!-- SLIDE 10 -->
+<section class="slide">
+  <div class="card">
+    <h2>REALITY CHECK</h2>
+    <p>Cheating gives results.</p>
+    <p>Learning gives ability.</p>
+    <p class="hard">
+      Ability outlasts results.
+    </p>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="slide">
+  <div class="card">
+    <h1>FINAL LINE</h1>
+    <p class="hard">Cheating doesn’t make you smart.</p>
+    <p class="hard">It makes you dependent.</p>
+    <p class="green">Struggle builds skill.</p>
+    <p class="small">
+      Based on real academic research on dishonesty,
+      peer influence, technology, and consequences.
+    </p>
+  </div>
+</section>
+
+</div>
+
+<script>
+function startAudio() {
+  const audio = document.getElementById("bgm");
+  audio.muted = false;
+  audio.play();
+  document.getElementById("audioOverlay").style.display = "none";
+}
+</script>
+
+</body>
+</html>
