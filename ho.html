@@ -2,91 +2,100 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Level Up or Lie?</title>
+<title>Integrity Under Pressure</title>
 
 <style>
+/* CORE RESET */
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
   background: #020617;
-  color: white;
+  color: #f8fafc;
   overflow-x: hidden;
 }
 
-.snap {
-  scroll-snap-type: y mandatory;
+/* SCROLL SYSTEM */
+.container {
   height: 100vh;
   overflow-y: scroll;
+  scroll-snap-type: y mandatory;
 }
 
 .slide {
-  scroll-snap-align: start;
   height: 100vh;
+  scroll-snap-align: start;
   display: flex;
-  justify-content: center;
   align-items: center;
-  text-align: center;
-  padding: 40px;
+  justify-content: center;
+  padding: 60px 40px;
 }
 
-.card {
+.content {
   max-width: 900px;
 }
 
+/* TYPOGRAPHY */
 h1 {
-  font-size: 4rem;
+  font-size: 3.8rem;
+  font-weight: 700;
   color: #38bdf8;
-  text-shadow: 0 0 25px rgba(56,189,248,0.8);
+  margin-bottom: 20px;
 }
 
 h2 {
-  font-size: 2.8rem;
+  font-size: 2.6rem;
   color: #f472b6;
+  margin-bottom: 20px;
 }
 
 p {
-  font-size: 1.4rem;
+  font-size: 1.35rem;
   line-height: 1.7;
+  margin: 15px 0;
 }
 
-.hard {
+.emphasis {
   color: #f87171;
-  font-weight: bold;
-  font-size: 1.6rem;
+  font-weight: 600;
 }
 
-.green {
+.resolution {
   color: #4ade80;
+  font-weight: 600;
 }
 
-.small {
-  opacity: 0.7;
+.subtle {
+  opacity: 0.75;
   font-size: 1.1rem;
 }
 
 /* AUDIO OVERLAY */
-#audioOverlay {
+#audioGate {
   position: fixed;
   inset: 0;
-  background: rgba(2,6,23,0.95);
-  z-index: 999;
+  background: rgba(2, 6, 23, 0.96);
+  z-index: 1000;
   display: flex;
-  justify-content: center;
   align-items: center;
-  flex-direction: column;
+  justify-content: center;
+  text-align: center;
 }
 
-#audioOverlay button {
-  padding: 20px 40px;
-  font-size: 1.3rem;
+#audioGate button {
+  padding: 18px 36px;
+  font-size: 1.2rem;
   border-radius: 40px;
   border: none;
-  cursor: pointer;
   background: #38bdf8;
-  color: black;
+  color: #020617;
+  cursor: pointer;
 }
 
-#audioOverlay p {
+#audioGate p {
   margin-top: 20px;
   opacity: 0.8;
 }
@@ -95,148 +104,169 @@ p {
 
 <body>
 
-<!-- BACKGROUND MUSIC (PHONK, INSTRUMENTAL) -->
-<audio id="bgm" loop muted>
-  <!-- Replace this file with ANY SCHOOL-SAFE PHONK INSTRUMENTAL -->
-  <source src="phonk.mp3" type="audio/mpeg">
+<!-- BACKGROUND MUSIC (INSTRUMENTAL PHONK STYLE) -->
+<audio id="bgAudio" loop muted>
+  <!-- 
+    Place a SCHOOL-APPROPRIATE, INSTRUMENTAL PHONK FILE here.
+    Example sources: Pixabay Music, FreePD, personal production.
+  -->
+  <source src="instrumental-phonk.mp3" type="audio/mpeg">
 </audio>
 
-<!-- TAP TO START AUDIO -->
-<div id="audioOverlay">
-  <button onclick="startAudio()">▶ TAP TO START</button>
-  <p>Background music on · instrumental phonk</p>
+<!-- USER START -->
+<div id="audioGate">
+  <div>
+    <button onclick="startExperience()">Enter</button>
+    <p>Audio on · instrumental background</p>
+  </div>
 </div>
 
-<div class="snap">
+<div class="container">
 
 <!-- SLIDE 1 -->
 <section class="slide">
-  <div class="card">
-    <h1>EVERYONE CHEATS.</h1>
-    <p class="small">(That’s what students say.)</p>
+  <div class="content">
+    <h1>Academic Dishonesty Is Not Rare</h1>
     <p>
-      Research found cheating is common, growing,
-      and treated like part of school life.
+      Multiple qualitative studies show that cheating is widely present
+      in modern education systems and increasingly treated as routine behavior.
+    </p>
+    <p class="subtle">
+      Students themselves describe it as “expected” rather than exceptional.
     </p>
   </div>
 </section>
 
 <!-- SLIDE 2 -->
 <section class="slide">
-  <div class="card">
-    <h2>HERE’S THE PROBLEM</h2>
+  <div class="content">
+    <h2>Normalization Changes Judgment</h2>
     <p>
-      When something feels normal,
-      people stop questioning it.
+      When dishonest behavior becomes common, moral resistance weakens.
+      Research participants reported that initial discomfort decreases
+      after repeated exposure.
     </p>
-    <p class="hard">
-      Normal doesn’t mean harmless.
+    <p class="emphasis">
+      Familiarity does not reduce harm — it reduces awareness.
     </p>
   </div>
 </section>
 
 <!-- SLIDE 3 -->
 <section class="slide">
-  <div class="card">
-    <h2>STUDENTS ADMITTED THIS</h2>
-    <p>The first time cheating feels wrong.</p>
-    <p>The second time feels easier.</p>
-    <p class="hard">Then the guilt disappears.</p>
+  <div class="content">
+    <h2>Pressure Is a Primary Driver</h2>
+    <p>
+      Students consistently cite academic pressure, performance anxiety,
+      and fear of failure as key reasons for dishonest decisions.
+    </p>
+    <p>
+      When outcomes matter more than understanding,
+      integrity becomes negotiable.
+    </p>
   </div>
 </section>
 
 <!-- SLIDE 4 -->
 <section class="slide">
-  <div class="card">
-    <h2>WHY IT HAPPENS</h2>
-    <p>Pressure to succeed is heavy.</p>
-    <p>Grades feel like survival.</p>
-    <p class="hard">
-      When winning matters more than learning,
-      integrity gets traded.
+  <div class="content">
+    <h2>Peer Influence Is Decisive</h2>
+    <p>
+      Focus-group research shows that students are significantly more likely
+      to cheat when peers do so openly.
+    </p>
+    <p class="emphasis">
+      Inaction communicates permission.
     </p>
   </div>
 </section>
 
 <!-- SLIDE 5 -->
 <section class="slide">
-  <div class="card">
-    <h2>PEER EFFECT</h2>
-    <p>“Everyone else is doing it.”</p>
-    <p class="hard">
-      Silence becomes approval.
+  <div class="content">
+    <h2>Technology Accelerated the Pattern</h2>
+    <p>
+      Digital access has reduced effort and increased opportunity.
+      Students report that online materials make plagiarism fast
+      and difficult to detect.
+    </p>
+    <p class="emphasis">
+      Ease of access does not eliminate responsibility.
     </p>
   </div>
 </section>
 
 <!-- SLIDE 6 -->
 <section class="slide">
-  <div class="card">
-    <h2>TECH MADE IT EASY</h2>
-    <p>Copy. Paste. Submit.</p>
-    <p class="hard">
-      Easy doesn’t mean free.
+  <div class="content">
+    <h2>Responsibility Is Often Displaced</h2>
+    <p>
+      Students frequently attribute dishonest behavior to weak enforcement,
+      ineffective instruction, or institutional failure.
+    </p>
+    <p class="emphasis">
+      Explanation does not equal exemption.
     </p>
   </div>
 </section>
 
 <!-- SLIDE 7 -->
 <section class="slide">
-  <div class="card">
-    <h2>BLAME MODE</h2>
-    <p>Teachers. Rules. System.</p>
-    <p class="hard">
-      Blame doesn’t cancel consequences.
+  <div class="content">
+    <h2>Behavior Forms Continuity</h2>
+    <p>
+      Research indicates a strong correlation between academic dishonesty
+      and unethical behavior in professional environments.
+    </p>
+    <p class="emphasis">
+      Habits established early persist under new titles.
     </p>
   </div>
 </section>
 
 <!-- SLIDE 8 -->
 <section class="slide">
-  <div class="card">
-    <h2>LONG GAME</h2>
+  <div class="content">
+    <h2>This Is Not About Punishment</h2>
     <p>
-      Research links school cheating
-      to dishonesty later in life.
+      The issue is not discipline, but development.
+      Learning bypassed is capacity never built.
     </p>
-    <p class="hard">
-      Habits don’t reset.
+    <p class="resolution">
+      Competence cannot be borrowed.
     </p>
   </div>
 </section>
 
 <!-- SLIDE 9 -->
 <section class="slide">
-  <div class="card">
-    <h2>THIS IS TRAINING</h2>
-    <p class="hard">
-      Every shortcut teaches dependency.
+  <div class="content">
+    <h2>Literature Reaches the Same Conclusion</h2>
+    <p>
+      In <em>Lord of the Flies</em>, social order collapses when rules
+      lose authority.
+    </p>
+    <p>
+      In <em>Through the Tunnel</em>, growth occurs through persistence,
+      not avoidance.
     </p>
   </div>
 </section>
 
 <!-- SLIDE 10 -->
 <section class="slide">
-  <div class="card">
-    <h2>REALITY CHECK</h2>
-    <p>Cheating gives results.</p>
-    <p>Learning gives ability.</p>
-    <p class="hard">
-      Ability outlasts results.
+  <div class="content">
+    <h1>Final Position</h1>
+    <p class="emphasis">
+      Dishonesty produces outcomes without ability.
     </p>
-  </div>
-</section>
-
-<!-- FINAL -->
-<section class="slide">
-  <div class="card">
-    <h1>FINAL LINE</h1>
-    <p class="hard">Cheating doesn’t make you smart.</p>
-    <p class="hard">It makes you dependent.</p>
-    <p class="green">Struggle builds skill.</p>
-    <p class="small">
-      Based on real academic research on dishonesty,
-      peer influence, technology, and consequences.
+    <p class="resolution">
+      Integrity produces ability without shortcuts.
+    </p>
+    <p class="subtle">
+      This presentation is grounded in academic research on student
+      dishonesty, peer influence, technological access, and long-term
+      ethical behavior.
     </p>
   </div>
 </section>
@@ -244,11 +274,11 @@ p {
 </div>
 
 <script>
-function startAudio() {
-  const audio = document.getElementById("bgm");
+function startExperience() {
+  const audio = document.getElementById("bgAudio");
   audio.muted = false;
   audio.play();
-  document.getElementById("audioOverlay").style.display = "none";
+  document.getElementById("audioGate").style.display = "none";
 }
 </script>
 
